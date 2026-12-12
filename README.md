@@ -1,27 +1,41 @@
-### Igor (`shu-flow`)
+# Igor (`shu-flow`)
 
-Systems-minded automation and tooling engineer building reliable 24/7 Python/VPS services and local-first JS/Node workspaces for remote media, digital, and operations teams — without heavy frameworks.
+Automation, integration, and tooling engineer for remote **Media, Traffic, and Digital Ops** teams. I build lean Linux/Python services, proxy/routing infrastructure, and local-first JS/Node workspaces without bloated frameworks.
 
-**Core Stack**
-- **Automation & Integrations:** Python 3.12+, `aiogram` v3, SQLite (WAL), LLM APIs (OpenRouter, multi-tier prompt caching, rate/budget guards, retry/backoff), PowerShell & Bash.
-- **Infrastructure & Ops:** Ubuntu 24.04 VPS, `systemd`, automated online backups, low-RAM 24/7 operations (`1 GB RAM`), checkpoint rollback scripts, and automated test suites.
-- **Local-First Tooling & UI:** Obsidian (`Bases`, `DataviewJS`, `Templater`, `Web Clipper`), zero-dependency JS views, scoped OKLCH CSS systems, and Node.js regression validators.
+## Core Stack
 
-### Featured Work
+| Area | Tools & Focus |
+| :--- | :--- |
+| **Infrastructure & Ops** | Debian 13 VPS (`1 vCPU / 2 GB RAM`), `systemd`, `Caddy` (auto-TLS 1.3), `Xray/3x-ui`, domain-based split-routing & static ISP proxy ops, Bash & PowerShell automation |
+| **Automation & Backend** | Python 3.12+, `aiogram` v3, SQLite (WAL), LLM APIs (OpenRouter, prompt caching, token budgets, retry/backoff), automated tests & rollback scripts |
+| **Local-First Tooling & UI** | Obsidian (`Bases`, `DataviewJS`, `Templater`, `Web Clipper`), zero-dependency JS views, scoped OKLCH CSS, Node.js regression validators |
 
-#### 1. [Obsidian Workspace Template](https://github.com/shu-flow/obsidian-workspace-template) — Public Template
-A local-first desktop workspace system on vanilla Obsidian Default Dark with zero external themes and zero network requests.
-- **Architecture:** 22-line declarative `00_Home.md` Bento cockpit backed by 4 zero-dependency JS views (`home-header`, `home-today`, `area-header`, `campaign-board`), a single shared runtime (`window.__lifeos`), 5 Area Hubs on `Obsidian Bases`, scoped OKLCH CSS snippets, and machine-readable maintainer contracts (`AGENTS.md`, `.agents/rules/`).
-- **Workflow & Analytics:** Daily `## Tasks` capture with inline `P1–P4` priorities paired with `P1–P3` project campaign boards, 28-day asymmetric EWMA `Rhythm` analytics, 5-sphere resonance rings (`step-2000` curve, `3xP1/day` anti-inflation cap, Rhythm-isolated Project XP), and Web Clipper presets.
-- **Verification:** Built-in zero-dependency Node.js regression validator (`42/42` checks covering JS syntax, CSS `!important` budgets, Bases schemas, DOM/SVG invariants, and strict zero-Cyrillic hygiene).
+## Featured Work
 
-<img src="https://raw.githubusercontent.com/shu-flow/obsidian-workspace-template/main/assets/dashboard.png" alt="Obsidian Workspace Template" />
+### 1. [Obsidian Workspace Template](https://github.com/shu-flow/obsidian-workspace-template) — Public Flagship
 
-#### 2. Stateful Telegram AI Assistant — Private · Production Case Study
-Autonomous 24/7 Python Telegram service integrating LLM APIs, long-term memory consolidation, and Vision processing. Repository is private due to personal data; architecture walkthrough available on request.
-- **Cost & Reliability:** Two-tier prompt caching (`90–96%` cache hit rate), strict daily token budgets, and resilient API error handling (`402/429/502/503` with exponential backoff).
-- **Resource Footprint:** Runs 24/7 on a minimal Ubuntu 24.04 VPS (`1 vCPU / 1 GB RAM`, `~176 MB` peak RAM) with SQLite WAL under a single write lock, automated nightly memory consolidation with loss-protection validation (`Loss-Cap`), and isolated Git audit history.
-- **Operations:** `43` automated tests, scripted deployment, online SQLite backups, and checkpoint rollback scripts.
+Local-first desktop workspace built on vanilla Obsidian Default Dark — zero external themes, zero bundlers, and zero network requests.
 
-### Contact
-- Telegram: [@uidshu](https://t.me/uidshu)
+<a href="https://github.com/shu-flow/obsidian-workspace-template">
+  <img src="https://raw.githubusercontent.com/shu-flow/obsidian-workspace-template/main/assets/dashboard.png" alt="Obsidian Workspace Template Dashboard" />
+</a>
+
+- **Architecture:** Declarative Bento dashboard backed by 4 zero-dependency JS views, a single shared runtime, 5 Area Hubs (`Obsidian Bases`), and a scoped OKLCH *Smoked Indigo Glass* CSS system.
+- **Verification:** Built-in zero-dependency Node.js regression validator (`42/42` checks covering JS syntax, CSS specificity budgets, Bases schemas, DOM/SVG invariants, and strict ASCII/English hygiene).
+- **Maintainability:** Machine-readable architecture contracts (`AGENTS.md`, `.agents/rules/`) keeping human contributors and AI coding agents aligned without drift.
+
+### 2. Linux VPS & Split-Routing Infrastructure — Live Ops
+
+Self-hosted Debian 13 (`1 vCPU / 2 GB RAM`) environment running `systemd` services, `Caddy` (TLS 1.3), and `Xray/3x-ui` with explicit domain-based split-routing, dedicated US Static ISP proxy egress, and Bash/PowerShell automation for routine maintenance.
+
+### 3. Stateful Telegram AI Assistant — Private · Archived Production Build
+
+Previously operated 24/7 Python service integrating LLM APIs (OpenRouter), long-term memory consolidation, and Vision processing (built on an earlier Ubuntu 24.04 `1 GB RAM` VPS; next lightweight Debian 13 iteration planned). Repository is private due to personal data; architecture walkthrough available on request.
+
+- **Stack & Storage:** Python 3.12+, `aiogram` v3, and SQLite in WAL mode under a single write lock, with automated nightly memory consolidation and loss-protection checks.
+- **Cost & Resilience:** Two-tier prompt caching (measured on warm multi-turn sessions), strict daily token budgets, and exponential retry/backoff for upstream API errors (`402/429/502/503`).
+- **Operations:** Automated `pytest` suite (`43` checks), scripted deployment, online SQLite backups, and checkpoint rollback scripts.
+
+## Contact
+
+- Telegram: [@uidshu](https://t.me/uidshu) · Remote · Async-friendly · UTC+4
