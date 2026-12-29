@@ -8,17 +8,16 @@ Automation, integration, and tooling engineer for remote **Media, Traffic, and D
 | :--- | :--- |
 | **Infrastructure & Ops** | Debian 13 VPS, `systemd`, `Caddy` (auto-TLS 1.3), `Xray` / `3x-ui`, `Hysteria2`, `AmneziaWG`, `realm`, domain-based split-routing & static ISP proxy ops, Bash & PowerShell automation |
 | **Automation & Backend** | `Python 3.15` (stdlib, `aiogram` v3), `Go 1.26` (`Wails` v3), SQLite (WAL), LLM APIs (prompt caching, token budgets, retry/backoff), automated tests & rollback scripts |
-| **Local-First Tooling & UI** | Obsidian (`DataviewJS`, `Templater`, `Task Count`), zero-dependency JS views, scoped OKLCH CSS, `Node.js 26` regression validators |
+| **Local-First Tooling & UI** | Obsidian (`DataviewJS`, `Templater`, `Task Count`), scoped OKLCH CSS, zero-dependency `Node.js` regression validators |
 
 ## Featured Work
 
 ### 1. [Obsidian Workspace Template](https://github.com/shu-flow/obsidian-workspace-template) — Public Flagship
 
-Local-first desktop workspace built on vanilla Obsidian Default Dark — zero external themes, zero bundlers, and zero network requests.
+Local-first desktop workspace built on vanilla Obsidian Default Dark — no external themes, no bundlers, and offline-first (the only outbound call is an allowlisted `USD -> RUB` FX refresh in `Wallet`).
 
-- **Architecture:** Declarative Bento dashboard backed by 5 zero-dependency JS views, a single shared runtime, 5 Area Hubs, and a scoped OKLCH *Smoked Indigo Glass* CSS system.
-- **Verification:** Built-in zero-dependency Node.js regression validator (`42/42` checks covering JS syntax, CSS specificity budgets, schemas, DOM/SVG invariants, and strict ASCII/English hygiene).
-- **Maintainability:** Machine-readable architecture contracts (`AGENTS.md`, `.agents/rules/`) keeping human contributors and AI coding agents aligned without drift.
+- **Architecture:** Declarative Bento dashboard (`00_Home.md`) backed by 6 DataviewJS views + shared `wallet-core.js`, 4 Area Hubs (`Tech`, `Career`, `Health`, `Life`), single-file `Wallet.md`, `02_Tasks/`, and 5 ordered OKLCH CSS snippets.
+- **Verification:** Built-in zero-dependency Node.js regression validator (`44/44` checks covering JS syntax, CSS specificity and `!important` budgets, WebP binary checks, YAML contracts, network allowlist, and strict ASCII/English hygiene).
 
 ### 2. Linux VPS & Split-Routing Infrastructure — Live Ops
 
