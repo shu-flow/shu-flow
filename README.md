@@ -12,7 +12,7 @@ Automation, integration, and tooling engineer for remote **Media, Traffic, and D
 
 ## Featured Work
 
-### 1. [Obsidian Workspace Template](https://github.com/shu-flow/obsidian-workspace-template) — Public Flagship
+### 1. [Tsukimono Obsidian](https://github.com/shu-flow/tsukimono-obsidian) — Public Flagship
 
 Local-first desktop workspace built on vanilla Obsidian Default Dark — no external themes, no bundlers, and offline-first (the only outbound call is an allowlisted `USD -> RUB` FX refresh in `Wallet`).
 
