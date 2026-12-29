@@ -14,10 +14,10 @@ Automation, integration, and tooling engineer for remote **Media, Traffic, and D
 
 ### 1. [Tsukimono Obsidian](https://github.com/shu-flow/tsukimono-obsidian) — Public Flagship
 
-Local-first desktop workspace built on vanilla Obsidian Default Dark — no external themes, no bundlers, and offline-first (the only outbound call is an allowlisted `USD -> RUB` FX refresh in `Wallet`).
+Local-first desktop workspace built on vanilla Obsidian Default Dark — no external themes, no bundlers, and 100% offline (zero network calls).
 
-- **Architecture:** Declarative Bento dashboard (`00_Home.md`) backed by 6 DataviewJS views + shared `wallet-core.js`, 4 Area Hubs (`Tech`, `Career`, `Health`, `Life`), single-file `Wallet.md`, `02_Tasks/`, and 5 ordered OKLCH CSS snippets.
-- **Verification:** Built-in zero-dependency Node.js regression validator (`44/44` checks covering JS syntax, CSS specificity and `!important` budgets, WebP binary checks, YAML contracts, network allowlist, and strict ASCII/English hygiene).
+- **Architecture:** Declarative Bento dashboard (`00_Home.md`) backed by 6 DataviewJS views + shared `wallet-core.js`, 4 Area Hubs (`Tech`, `Career`, `Health`, `Life`), single-file multi-currency `Wallet.md` (USD default), `02_Tasks/`, and 5 ordered OKLCH CSS snippets.
+- **Verification:** Built-in zero-dependency Node.js regression validator (`44/44` checks covering JS syntax, CSS specificity and `!important` budgets, WebP binary checks, YAML contracts, zero-network enforcement, and strict ASCII/English hygiene).
 
 ### 2. Linux VPS & Split-Routing Infrastructure — Live Ops
 
