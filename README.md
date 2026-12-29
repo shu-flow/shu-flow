@@ -1,4 +1,4 @@
-# Igor (`shu-flow`)
+# shu
 
 Automation, integration, and tooling engineer for remote **Media, Traffic, and Digital Ops** teams. I build lean Linux/Python/Go services, proxy/routing infrastructure, and local-first desktop tooling without bloated frameworks.
 
